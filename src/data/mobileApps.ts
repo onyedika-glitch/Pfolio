@@ -4,6 +4,7 @@ export type MobileApp = {
   platform: string
   blurb: string
   caseStudy?: string
+  store?: { label: string; href: string; icon: string }
   // Store graphics already include a device frame and caption; raw captures need one drawn around them.
   framed: boolean
   screens: { src: string; alt: string }[]
@@ -18,6 +19,7 @@ export const mobileApps: MobileApp[] = [
     platform: 'Flutter · Android',
     blurb: 'IELTS practice with an AI examiner. You speak your answers out loud and get a band score with specific fixes in minutes.',
     caseStudy: '/work/japa-coach',
+    store: { label: 'Get it on Google Play', href: 'https://play.google.com/store/apps/details?id=com.japacoach.app', icon: 'fab fa-google-play' },
     framed: false,
     screens: [
       { src: `${dir('japa-coach')}/01-speaking-test.jpg`, alt: 'Japa Coach speaking test question' },

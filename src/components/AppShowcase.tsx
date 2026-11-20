@@ -26,12 +26,20 @@ export default function AppShowcase({ app }: { app: MobileApp }) {
           <h3 style={{ fontSize: 'clamp(18px, 3vw, 22px)', fontWeight: 800, letterSpacing: '-0.03em', color: '#0F172A', marginBottom: '6px' }}>{app.name}</h3>
           <p style={{ fontSize: '14px', color: '#475569', lineHeight: 1.6, maxWidth: '560px' }}>{app.blurb}</p>
         </div>
+        <div className="flex flex-wrap gap-2 shrink-0 self-start sm:self-auto">
+        {app.store && (
+          <a href={app.store.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 no-underline"
+            style={{ fontSize: '13px', fontWeight: 600, color: '#0F172A', background: '#fff', border: '1px solid rgba(15,23,42,0.15)', padding: '9px 18px', borderRadius: '100px' }}>
+            <i className={app.store.icon} style={{ fontSize: '12px' }}></i> {app.store.label}
+          </a>
+        )}
         {app.caseStudy && (
-          <Link to={app.caseStudy} className="inline-flex items-center gap-1.5 no-underline shrink-0 self-start sm:self-auto"
+          <Link to={app.caseStudy} className="inline-flex items-center gap-1.5 no-underline"
             style={{ fontSize: '13px', fontWeight: 600, color: '#fff', background: '#0F172A', padding: '10px 20px', borderRadius: '100px' }}>
             Read the story <i className="fas fa-arrow-right" style={{ fontSize: '11px' }}></i>
           </Link>
         )}
+        </div>
       </div>
       <div className="flex gap-4 overflow-x-auto no-scrollbar p-5 md:p-7" style={{ scrollSnapType: 'x mandatory' }}>
         {app.screens.map((s) => (

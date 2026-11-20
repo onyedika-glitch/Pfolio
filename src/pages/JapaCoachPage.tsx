@@ -5,6 +5,7 @@ export default function JapaCoachPage() {
   return (
     <CaseStudyLayout
       mobileApps={mobileApps.filter(a => a.slug === 'japa-coach')}
+      links={[{ label: 'Get it on Google Play', href: 'https://play.google.com/store/apps/details?id=com.japacoach.app', icon: 'fab fa-google-play' }]}
       eyebrow="Case Study · AI EdTech"
       headline={<>Japa Coach<br />AI IELTS Practice</>}
       subhead="An AI IELTS coach for Nigerians preparing to study, work or settle abroad. Speak your answers out loud, write essays, take full Reading and Listening tests, and get an estimated band with specific fixes in minutes. Web app plus a native Android app."
@@ -44,7 +45,7 @@ export default function JapaCoachPage() {
         { num:'04', title:'Native App, Same API', desc:'The Android app is Flutter, not a web wrapper, so recording, audio and timers feel native. Mobile uses token auth while the website keeps secure cookie sessions.' },
       ]}
       resultCards={[{ value:'4', label:'IELTS modules + full mock exams' },{ value:'96', label:'Speaking questions with examiner voice' },{ value:'160', label:'Reading & listening questions' },{ value:'Live', label:'japacoach.com' }]}
-      resultBody="Japa Coach is live at japacoach.com with Speaking, Writing, Reading and Listening practice, full mock exams and study plans, and real users taking speaking tests from the first day. The native Android app is built and launching on Google Play."
+      resultBody="Japa Coach is live at japacoach.com with Speaking, Writing, Reading and Listening practice, full mock exams and study plans, and real users taking speaking tests from the first day. The native Android app is live on Google Play."
       founderNote1="I built Japa Coach for people like me and my friends: smart, ready to relocate, but held back by one exam and the cost of preparing for it."
       founderNote2="Running speech recognition myself instead of paying per minute is what makes a ₦1,500 weekly pass possible."
       nextCaseTitle="YouExtractor: Tutorial to Course & Code Generator" nextCaseDesc="Turns YouTube coding tutorials into structured guides and runnable code projects using AI." nextCaseLink="/work/youextractor"
