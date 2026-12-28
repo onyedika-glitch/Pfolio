@@ -5,7 +5,7 @@ import Footer from '../components/Footer'
 import CTABanner from '../components/CTABanner'
 import ProjectCard from '../components/ProjectCard'
 import { projects } from '../data/projects'
-import { PINK, INK, MUTED, card } from '../components/ui'
+import { ACCENT, INK, MUTED, card } from '../components/ui'
 
 const categories = [
   { key: 'all', label: 'All' },
@@ -45,7 +45,7 @@ export default function WorkPage() {
           All live in production
         </div>
         <h1 className="fade-in-2" style={{ fontSize: 'clamp(34px, 6vw, 64px)', fontWeight: 900, lineHeight: 1.06, letterSpacing: '-0.04em', color: INK, marginBottom: '22px', maxWidth: '820px' }}>
-          Things I've <span style={{ color: PINK }}>shipped.</span>
+          Things I've <span style={{ color: ACCENT }}>shipped.</span>
         </h1>
         <p className="fade-in-3" style={{ fontSize: 'clamp(15px, 1.5vw, 18px)', fontWeight: 500, color: '#1E293B', lineHeight: 1.7, maxWidth: '640px', marginBottom: '36px' }}>
           Everything I've shipped, from AI tools and fintech platforms to marketplaces and websites. Each one is live, with the full story behind it.

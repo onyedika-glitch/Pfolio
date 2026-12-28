@@ -3,6 +3,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/team",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/team.md",
+      "destination": "/about.md",
+      "permanent": true
+    },
+    {
       "source": "/work/(aning|atom-group|caremandate|chef-academy|eportal|floorhosting|handyman-ng|ilearnova|more|pension-app|placebet247|restaurant-ui|selfany|sportal|student-board|unlimited-healthcare)",
       "destination": "/work",
       "permanent": true
@@ -27,7 +37,7 @@
       "permanent": false
     },
     {
-      "source": "/:page(work|services|tech-stack|team|contact)",
+      "source": "/:page(work|services|tech-stack|about|contact)",
       "has": [
         {
           "type": "header",
@@ -67,7 +77,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|assets/|og-image\\.jpg|og-image\\.png|robots\\.txt|sitemap\\.xml|favicon\\.ico|work/|services/|tech-stack|team|contact|.*\\.[a-zA-Z0-9]+$).*)",
+      "source": "/((?!api/|assets/|og-image\\.jpg|og-image\\.png|robots\\.txt|sitemap\\.xml|favicon\\.ico|work/|services/|tech-stack|about|contact|.*\\.[a-zA-Z0-9]+$).*)",
       "destination": "/index.html"
     }
   ],
@@ -116,7 +126,7 @@
       ]
     },
     {
-      "source": "/((?:work|services|tech-stack|team|contact)(?:/[a-z0-9-]+)?)?",
+      "source": "/((?:work|services|tech-stack|about|contact)(?:/[a-z0-9-]+)?)?",
       "headers": [
         {
           "key": "Vary",
@@ -223,15 +233,15 @@
       ]
     },
     {
-      "source": "/team.md",
+      "source": "/about.md",
       "headers": [
         {
           "key": "Link",
-          "value": "<https://devomogo.tech/team>; rel=\"canonical\""
+          "value": "<https://devomogo.tech/about>; rel=\"canonical\""
         },
         {
           "key": "Content-Location",
-          "value": "https://devomogo.tech/team"
+          "value": "https://devomogo.tech/about"
         }
       ]
     },

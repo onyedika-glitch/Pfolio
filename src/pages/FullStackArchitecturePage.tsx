@@ -1,6 +1,6 @@
 import React from 'react'
 import ServiceLayout from '../components/ServiceLayout'
-import { INK, PINK, card, glass, Heading } from '../components/ui'
+import { INK, ACCENT, card, glass, Heading } from '../components/ui'
 
 const stack = [
   { cat: 'Frontend & mobile', icon: 'fa-display', items: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Blade + Alpine.js', 'Flutter', 'Expo React Native', 'Capacitor'] },
@@ -49,8 +49,8 @@ export default function FullStackArchitecturePage() {
               {stack.map((g) => (
                 <div key={g.cat} data-reveal className="p-6" style={card}>
                   <div className="flex items-center gap-3 mb-4">
-                    <div style={{ width: '36px', height: '36px', background: '#FDF2F8', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                      <i className={`fas ${g.icon}`} style={{ fontSize: '14px', color: PINK }}></i>
+                    <div style={{ width: '36px', height: '36px', background: '#EFF6FF', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      <i className={`fas ${g.icon}`} style={{ fontSize: '14px', color: ACCENT }}></i>
                     </div>
                     <div style={{ fontSize: '15px', fontWeight: 800, color: INK }}>{g.cat}</div>
                   </div>

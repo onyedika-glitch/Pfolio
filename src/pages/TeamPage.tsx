@@ -5,7 +5,7 @@ import Seo from '../components/Seo'
 import Footer from '../components/Footer'
 import CTABanner from '../components/CTABanner'
 import { projectByLink } from '../components/ProjectCard'
-import { PINK, INK, MUTED, card, glass, Heading } from '../components/ui'
+import { ACCENT, INK, MUTED, card, glass, Heading } from '../components/ui'
 
 const socials = [
   { href: 'https://www.linkedin.com/in/webdev-omogo-5a6980345', icon: 'fab fa-linkedin-in', label: 'LinkedIn' },
@@ -35,7 +35,7 @@ export default function TeamPage() {
         title="About | Omogo Peter Onyedika, Senior Software Infrastructure Engineer | DevOmogo"
         description="Omogo Peter Onyedika is a Senior Software Infrastructure Engineer and the founder of Japa Coach, YouExtractor, Gigora Network and Sadar Properties."
         keywords="Omogo Peter Onyedika, software engineer, founder, DevOmogo, senior software infrastructure engineer"
-        jsonLd={{ "@context": "https://schema.org", "@type": "Person", name: 'Omogo Peter Onyedika', jobTitle: 'Senior Software Infrastructure Engineer', url: 'https://devomogo.tech/team', sameAs: socials.map((s) => s.href) }}
+        jsonLd={{ "@context": "https://schema.org", "@type": "Person", name: 'Omogo Peter Onyedika', jobTitle: 'Senior Software Infrastructure Engineer', url: 'https://devomogo.tech/about', sameAs: socials.map((s) => s.href) }}
       />
 
       {/* HERO */}
@@ -43,7 +43,7 @@ export default function TeamPage() {
         <div className="grid items-center gap-10 lg:gap-16 grid-cols-1 lg:grid-cols-[1.2fr_1fr]">
           <div className="min-w-0">
             <h1 className="fade-in-2" style={{ fontSize: 'clamp(34px, 6vw, 64px)', fontWeight: 900, lineHeight: 1.06, letterSpacing: '-0.04em', color: INK, marginBottom: '22px' }}>
-              Hi, I'm <span style={{ color: PINK }}>Omogo Peter Onyedika.</span>
+              Hi, I'm <span style={{ color: ACCENT }}>Omogo Peter Onyedika.</span>
             </h1>
             <p className="fade-in-3" style={{ fontSize: 'clamp(15px, 1.5vw, 18px)', fontWeight: 500, color: '#1E293B', lineHeight: 1.7, marginBottom: '30px', maxWidth: '580px' }}>
               I'm a software engineer who builds the hard parts of products: payments, marketplaces, and AI that actually ships. I work with a few clients at a time, and I write the code myself.
@@ -98,13 +98,13 @@ export default function TeamPage() {
             <div style={{ fontSize: '13px', fontWeight: 700, color: INK, marginBottom: '16px' }}>Products I founded</div>
             <div className="flex flex-col gap-2">
               {founded.map(projectByLink).filter((p): p is NonNullable<typeof p> => Boolean(p)).map((p) => (
-                <Link key={p.link} to={p.link} className="flex items-center gap-4 no-underline rounded-xl p-2 transition-colors duration-200 hover:bg-pink-50">
+                <Link key={p.link} to={p.link} className="flex items-center gap-4 no-underline rounded-xl p-2 transition-colors duration-200 hover:bg-blue-50">
                   <img src={`/assets/${p.img}`} alt="" className="shrink-0" style={{ width: '72px', height: '48px', objectFit: 'cover', objectPosition: 'top', borderRadius: '8px', background: p.bg }} />
                   <div className="min-w-0 flex-1">
                     <div style={{ fontSize: '15px', fontWeight: 800, color: INK }}>{p.title.split(':')[0]}</div>
                     <div className="truncate" style={{ fontSize: '12.5px', color: MUTED }}>{p.title.split(':')[1]?.trim()}</div>
                   </div>
-                  <i className="fas fa-arrow-right shrink-0" style={{ fontSize: '12px', color: PINK }}></i>
+                  <i className="fas fa-arrow-right shrink-0" style={{ fontSize: '12px', color: ACCENT }}></i>
                 </Link>
               ))}
             </div>
@@ -118,8 +118,8 @@ export default function TeamPage() {
         <div data-reveal-group className="grid gap-4 md:gap-5 grid-cols-1 md:grid-cols-3 mt-10">
           {beliefs.map((item) => (
             <div key={item.title} data-reveal className="p-6 md:p-8" style={card}>
-              <div style={{ width: '44px', height: '44px', background: '#FDF2F8', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '18px' }}>
-                <i className={`fas ${item.icon}`} style={{ fontSize: '18px', color: PINK }}></i>
+              <div style={{ width: '44px', height: '44px', background: '#EFF6FF', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '18px' }}>
+                <i className={`fas ${item.icon}`} style={{ fontSize: '18px', color: ACCENT }}></i>
               </div>
               <h3 style={{ fontSize: '18px', fontWeight: 800, letterSpacing: '-0.03em', color: INK, marginBottom: '10px' }}>{item.title}</h3>
               <p style={{ fontSize: '14px', lineHeight: 1.7, color: MUTED }}>{item.desc}</p>

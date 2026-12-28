@@ -3,7 +3,7 @@ import Navbar from '../components/Navbar'
 import Seo from '../components/Seo'
 import Footer from '../components/Footer'
 import CTABanner from '../components/CTABanner'
-import { PINK, INK, MUTED, card, glass, Heading, Lead } from '../components/ui'
+import { ACCENT, INK, MUTED, card, glass, Heading, Lead } from '../components/ui'
 
 const techCategories = [
   {
@@ -51,7 +51,7 @@ export default function TechStackPage() {
       {/* HERO */}
       <section className="site-container pt-28 md:pt-36 lg:pt-44 pb-12 md:pb-16">
         <h1 className="fade-in-2" style={{ fontSize: 'clamp(34px, 6vw, 64px)', fontWeight: 900, lineHeight: 1.06, letterSpacing: '-0.04em', color: INK, marginBottom: '22px', maxWidth: '820px' }}>
-          The tools I <span style={{ color: PINK }}>reach for.</span>
+          The tools I <span style={{ color: ACCENT }}>reach for.</span>
         </h1>
         <p className="fade-in-3" style={{ fontSize: 'clamp(15px, 1.5vw, 18px)', fontWeight: 500, color: '#1E293B', lineHeight: 1.7, maxWidth: '640px' }}>
           I pick what fits the job, not what's trending. Here's everything I use, from the screens people tap to the servers underneath, and all of it has run in production.
@@ -64,8 +64,8 @@ export default function TechStackPage() {
           {techCategories.map((cat, i) => (
             <div key={cat.title} data-reveal className={`p-6 md:p-8 ${i < 2 ? 'lg:col-span-3' : 'lg:col-span-2'}`} style={card}>
               <div className="flex items-center gap-3 mb-4">
-                <div className="shrink-0" style={{ width: '44px', height: '44px', background: '#FDF2F8', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <i className={`fas ${cat.icon}`} style={{ fontSize: '18px', color: PINK }}></i>
+                <div className="shrink-0" style={{ width: '44px', height: '44px', background: '#EFF6FF', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <i className={`fas ${cat.icon}`} style={{ fontSize: '18px', color: ACCENT }}></i>
                 </div>
                 <h2 style={{ fontSize: '20px', fontWeight: 900, letterSpacing: '-0.03em', color: INK }}>{cat.title}</h2>
               </div>
@@ -86,7 +86,6 @@ export default function TechStackPage() {
           <Heading>Want to see the code?</Heading>
           <Lead>My public repos and side projects are on GitHub. It's a good way to see how I write code.</Lead>
           <div data-reveal className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 p-6 md:p-8 relative overflow-hidden" style={{ background: INK, borderRadius: '16px' }}>
-            <div className="absolute pointer-events-none" style={{ top: '-60px', right: '-40px', width: '220px', height: '220px', background: 'radial-gradient(circle, rgba(236,72,153,0.35) 0%, transparent 70%)' }} />
             <div className="flex items-center gap-4 relative min-w-0">
               <i className="fab fa-github" style={{ fontSize: '36px', color: '#fff' }}></i>
               <div className="min-w-0">

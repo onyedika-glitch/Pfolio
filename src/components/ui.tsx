@@ -2,7 +2,7 @@ import React from 'react'
 
 // Building blocks of the homepage design, shared so every page looks the same.
 
-export const PINK = '#BE185D'
+export const ACCENT = '#1D4ED8'
 export const INK = '#0F172A'
 export const MUTED = '#475569'
 

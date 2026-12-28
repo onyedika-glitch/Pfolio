@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { projects } from '../data/projects'
-import { PINK, INK, MUTED, card } from './ui'
+import { ACCENT, INK, MUTED, card } from './ui'
 
 type Project = (typeof projects)[number]
 
@@ -36,7 +36,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           </a>
         )}
         {extension && (
-          <a href={extension} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 no-underline" style={{ fontSize: '13px', fontWeight: 600, color: PINK }}>
+          <a href={extension} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 no-underline" style={{ fontSize: '13px', fontWeight: 600, color: ACCENT }}>
             <i className="fab fa-chrome" style={{ fontSize: '12px' }}></i> Chrome extension
           </a>
         )}

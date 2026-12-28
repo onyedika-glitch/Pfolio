@@ -31,7 +31,7 @@ export default function Logo({ size = 44, variant = 'navy', textColor, subColor 
           fontWeight: 600,
           letterSpacing: '0.15em',
           textTransform: 'uppercase',
-          color: subColor || '#BE185D',
+          color: subColor || '#1D4ED8',
           lineHeight: 1,
         }}>Software Engineer</span>
       </div>

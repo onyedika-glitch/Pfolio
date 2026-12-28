@@ -5,7 +5,7 @@ import Seo from './Seo'
 import Footer from './Footer'
 import CTABanner from './CTABanner'
 import ProjectCard, { projectByLink } from './ProjectCard'
-import { PINK, INK, MUTED, card, glass, Heading } from './ui'
+import { ACCENT, INK, MUTED, card, glass, Heading } from './ui'
 
 interface Props {
   seo: { title: string; description: string; keywords: string }
@@ -57,7 +57,7 @@ export default function ServiceLayout({ seo, name, icon, headline, intro, whatYo
             <ul className="list-none m-0 p-0 flex flex-col gap-4">
               {whatYouGet.map((item) => (
                 <li key={item} className="flex gap-3" style={{ fontSize: '15px', lineHeight: 1.5, color: '#334155' }}>
-                  <i className="fas fa-circle-check shrink-0" style={{ fontSize: '16px', color: PINK, marginTop: '2px' }}></i>
+                  <i className="fas fa-circle-check shrink-0" style={{ fontSize: '16px', color: ACCENT, marginTop: '2px' }}></i>
                   {item}
                 </li>
               ))}
@@ -90,8 +90,8 @@ export default function ServiceLayout({ seo, name, icon, headline, intro, whatYo
           {approach.map((a, i) => (
             <div key={a.title} data-reveal className="p-6 md:p-8" style={card}>
               <div className="flex items-center justify-between mb-5">
-                <div style={{ width: '44px', height: '44px', background: '#FDF2F8', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <i className={`fas ${a.icon}`} style={{ fontSize: '18px', color: PINK }}></i>
+                <div style={{ width: '44px', height: '44px', background: '#EFF6FF', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <i className={`fas ${a.icon}`} style={{ fontSize: '18px', color: ACCENT }}></i>
                 </div>
                 <span style={{ fontSize: '13px', fontWeight: 800, color: '#CBD5E1' }}>{String(i + 1).padStart(2, '0')}</span>
               </div>

@@ -3,7 +3,7 @@
 //
 // Environment variables (Vercel → Project → Settings → Environment Variables):
 //   RESEND_API_KEY  required
-//   CONTACT_TO      optional, defaults to omogopeter@devomogo.tech
+//   CONTACT_TO      optional, defaults to omogopeter48@gmail.com
 //   CONTACT_FROM    optional, defaults to Resend's test sender. Once devomogo.tech is
 //                   verified in Resend, set it to e.g. "Portfolio <hello@devomogo.tech>".
 
@@ -42,7 +42,7 @@ export default async function handler(req, res) {
 
   const payload = {
     from: process.env.CONTACT_FROM || 'Portfolio contact form <onboarding@resend.dev>',
-    to: [process.env.CONTACT_TO || 'omogopeter@devomogo.tech'],
+    to: [process.env.CONTACT_TO || 'omogopeter48@gmail.com'],
     subject: `Project enquiry from ${name}`,
     text: `${message}\n\n${name}${email ? ` <${email}>` : ''}\nSent from devomogo.tech/contact`,
     ...(email ? { reply_to: email } : {}),

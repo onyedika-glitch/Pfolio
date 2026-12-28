@@ -24,7 +24,6 @@ export default function ProjectDetailLayout({
     <div style={{ fontFamily: 'Inter, sans-serif', background: '#F8FAFC', color: '#0F172A' }}>
       <Navbar />
       <section style={{ background: bg, position: 'relative', overflow: 'hidden' }} className="pt-28 md:pt-40 pb-16 md:pb-24">
-        <div className="absolute pointer-events-none hidden sm:block" style={{ top: '-120px', right: '-80px', width: '600px', height: '600px', background: `radial-gradient(circle, ${glow} 0%, transparent 65%)` }} />
         <div className="site-container relative z-10">
           <div className="inline-flex items-center gap-2 mb-6 fade-in flex-wrap" style={{ fontSize: '11px', fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: labelColor }}>
             <Link to="/work" className="no-underline" style={{ color: labelColor }}>Work</Link>

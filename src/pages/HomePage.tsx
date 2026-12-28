@@ -6,7 +6,7 @@ import Footer from '../components/Footer'
 import CTABanner from '../components/CTABanner'
 import AppShowcase from '../components/AppShowcase'
 import { mobileApps } from '../data/mobileApps'
-import { PINK, INK, MUTED, card, glass, Heading, Lead } from '../components/ui'
+import { ACCENT, INK, MUTED, card, glass, Heading, Lead } from '../components/ui'
 
 
 const projects = [
@@ -45,7 +45,7 @@ export default function HomePage() {
           <div className="min-w-0">
             <h1 className="fade-in-2" style={{ fontSize: 'clamp(34px, 6vw, 64px)', fontWeight: 900, lineHeight: 1.06, letterSpacing: '-0.04em', color: INK, marginBottom: '22px' }}>
               You bring the idea.<br />
-              I build the software <span style={{ color: PINK }}>that holds it up.</span>
+              I build the software <span style={{ color: ACCENT }}>that holds it up.</span>
             </h1>
             <p className="fade-in-3" style={{ fontSize: 'clamp(15px, 1.5vw, 18px)', fontWeight: 500, color: '#1E293B', lineHeight: 1.7, marginBottom: '30px', maxWidth: '560px' }}>
               Payments that need to add up. Marketplaces where everyone gets paid. AI features people actually use. That's the kind of work I love. I only take on a few projects at a time, so you get my full attention from the first call to launch day, and after.
@@ -54,7 +54,7 @@ export default function HomePage() {
               <Link to="/work" className="inline-flex items-center justify-center gap-2 no-underline transition-all duration-200" style={{ background: INK, color: '#fff', padding: '15px 28px', borderRadius: '100px', fontSize: '14px', fontWeight: 600 }}>
                 See what I've built <i className="fas fa-arrow-right" style={{ fontSize: '12px' }}></i>
               </Link>
-              <a href="mailto:omogopeter@devomogo.tech" className="inline-flex items-center justify-center gap-2 no-underline transition-all duration-200" style={{ background: '#fff', color: INK, padding: '14px 28px', borderRadius: '100px', fontSize: '14px', fontWeight: 600, border: '1px solid rgba(15,23,42,0.12)' }}>
+              <a href="mailto:omogopeter48@gmail.com" className="inline-flex items-center justify-center gap-2 no-underline transition-all duration-200" style={{ background: '#fff', color: INK, padding: '14px 28px', borderRadius: '100px', fontSize: '14px', fontWeight: 600, border: '1px solid rgba(15,23,42,0.12)' }}>
                 Book a quick call
               </a>
             </div>
@@ -71,17 +71,17 @@ export default function HomePage() {
             <ul className="list-none m-0 p-0">
               {recent.map((r, i) => (
                 <li key={r.name} style={{ borderTop: i ? '1px solid #F1F5F9' : 'none' }}>
-                  <Link to={r.link} className="flex items-center justify-between gap-4 no-underline transition-colors duration-200 hover:bg-pink-50" style={{ padding: '16px 20px' }}>
+                  <Link to={r.link} className="flex items-center justify-between gap-4 no-underline transition-colors duration-200 hover:bg-blue-50" style={{ padding: '16px 20px' }}>
                     <div className="min-w-0">
                       <div style={{ fontSize: '15px', fontWeight: 800, letterSpacing: '-0.02em', color: INK }}>{r.name}</div>
                       <div style={{ fontSize: '13px', color: '#64748B', marginTop: '2px' }}>{r.what}</div>
                     </div>
-                    <i className="fas fa-arrow-right shrink-0" style={{ fontSize: '12px', color: PINK }}></i>
+                    <i className="fas fa-arrow-right shrink-0" style={{ fontSize: '12px', color: ACCENT }}></i>
                   </Link>
                 </li>
               ))}
             </ul>
-            <div style={{ padding: '12px 20px', background: '#FDF2F8', fontSize: '12.5px', color: '#9D174D', fontWeight: 500 }}>
+            <div style={{ padding: '12px 20px', background: '#EFF6FF', fontSize: '12.5px', color: '#1E40AF', fontWeight: 500 }}>
               Fintech · Healthcare · AI · Full-stack web &amp; mobile
             </div>
           </div>
@@ -94,9 +94,9 @@ export default function HomePage() {
           <div className="marquee-track">
             {[...projects, ...projects].map((p, i) => (
               <Link key={i} to={p.link} className="marquee-item no-underline" style={{ display: 'inline-flex', alignItems: 'center', whiteSpace: 'nowrap', flexShrink: 0, margin: '0 26px' }}>
-                <span style={{ color: PINK, opacity: 0.6, fontWeight: 400, fontSize: '14px', marginRight: '8px' }}>[</span>
+                <span style={{ color: ACCENT, opacity: 0.6, fontWeight: 400, fontSize: '14px', marginRight: '8px' }}>[</span>
                 <span style={{ fontSize: '15px', fontWeight: 800, letterSpacing: '-0.02em', color: '#334155' }}>{p.name}</span>
-                <span style={{ color: PINK, opacity: 0.6, fontWeight: 400, fontSize: '14px', marginLeft: '8px' }}>]</span>
+                <span style={{ color: ACCENT, opacity: 0.6, fontWeight: 400, fontSize: '14px', marginLeft: '8px' }}>]</span>
               </Link>
             ))}
           </div>
@@ -115,8 +115,8 @@ export default function HomePage() {
           ].map((s) => (
             <div key={s.title} data-reveal className="p-6 md:p-8" style={card}>
               <div className="flex items-center justify-between mb-5">
-                <div style={{ width: '44px', height: '44px', background: '#FDF2F8', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <i className={`fas ${s.icon}`} style={{ fontSize: '18px', color: PINK }}></i>
+                <div style={{ width: '44px', height: '44px', background: '#EFF6FF', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <i className={`fas ${s.icon}`} style={{ fontSize: '18px', color: ACCENT }}></i>
                 </div>
                 <div style={{ fontSize: '11px', fontWeight: 600, letterSpacing: '0.1em', color: '#94A3B8', fontFamily: 'Courier New, monospace' }}>{s.num}</div>
               </div>
@@ -189,7 +189,7 @@ export default function HomePage() {
             { title: 'It’s yours', desc: 'Docs, walkthroughs and a proper handover, so your team can run it confidently without needing to call me.' },
           ].map((step, i) => (
             <li key={step.title} data-reveal className="p-6" style={card}>
-              <span style={{ display: 'grid', placeItems: 'center', width: '30px', height: '30px', borderRadius: '8px', background: PINK, color: '#fff', fontSize: '13px', fontWeight: 800, marginBottom: '16px' }}>{i + 1}</span>
+              <span style={{ display: 'grid', placeItems: 'center', width: '30px', height: '30px', borderRadius: '8px', background: ACCENT, color: '#fff', fontSize: '13px', fontWeight: 800, marginBottom: '16px' }}>{i + 1}</span>
               <h3 style={{ fontSize: '17px', fontWeight: 800, letterSpacing: '-0.03em', color: INK, marginBottom: '8px' }}>{step.title}</h3>
               <p style={{ fontSize: '13.5px', lineHeight: 1.65, color: MUTED }}>{step.desc}</p>
             </li>
@@ -211,8 +211,8 @@ export default function HomePage() {
               { icon: 'fa-brain', title: 'Integrations & AI', tags: ['Stripe', 'PayPal', 'Paystack', 'Mailchimp API', 'OpenAI', 'Claude API', 'Gemini API', 'OAuth 2.0', 'Google Play', 'Chrome Extensions'] },
             ].map(col => (
               <div key={col.title} data-reveal className="p-5 md:p-6" style={card}>
-                <div style={{ width: '40px', height: '40px', background: '#FDF2F8', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
-                  <i className={`fas ${col.icon}`} style={{ fontSize: '16px', color: PINK }}></i>
+                <div style={{ width: '40px', height: '40px', background: '#EFF6FF', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
+                  <i className={`fas ${col.icon}`} style={{ fontSize: '16px', color: ACCENT }}></i>
                 </div>
                 <div style={{ fontSize: '14px', fontWeight: 800, letterSpacing: '-0.02em', color: INK, marginBottom: '14px' }}>{col.title}</div>
                 <div className="flex flex-wrap gap-1.5">
@@ -224,12 +224,11 @@ export default function HomePage() {
             ))}
           </div>
           <div data-reveal className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 p-6 md:p-8 relative overflow-hidden" style={{ background: INK, borderRadius: '16px' }}>
-            <div className="absolute pointer-events-none" style={{ top: '-60px', right: '-40px', width: '220px', height: '220px', background: 'radial-gradient(circle, rgba(236,72,153,0.35) 0%, transparent 70%)' }} />
             <div style={{ position: 'relative', zIndex: 1 }} className="min-w-0">
               <div style={{ fontSize: 'clamp(16px, 3vw, 20px)', fontWeight: 900, letterSpacing: '-0.03em', color: '#fff', marginBottom: '6px' }}>Want to see the code?</div>
               <div style={{ fontSize: '13.5px', color: '#94A3B8', lineHeight: 1.5, wordBreak: 'break-word' }}>
                 My public repos and side projects live at{' '}
-                <a href="https://github.com/onyedika-glitch" target="_blank" rel="noopener noreferrer" style={{ color: '#F9A8D4', textDecoration: 'none' }}>github.com/onyedika-glitch</a>
+                <a href="https://github.com/onyedika-glitch" target="_blank" rel="noopener noreferrer" style={{ color: '#93C5FD', textDecoration: 'none' }}>github.com/onyedika-glitch</a>
               </div>
             </div>
             <a href="https://github.com/onyedika-glitch" target="_blank" rel="noopener noreferrer"
@@ -247,24 +246,47 @@ export default function HomePage() {
       <section id="team" className="site-container section-pad">
         <div data-reveal className="grid grid-cols-1 lg:grid-cols-2 overflow-hidden" style={card}>
           <div className="min-w-0 order-2 lg:order-1 p-6 sm:p-10 lg:p-14 flex flex-col justify-center">
-            <h2 style={{ fontSize: 'clamp(28px, 5vw, 48px)', fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1.08, color: INK, marginBottom: '20px' }}>Hi, I'm Peter.</h2>
-            <p style={{ fontSize: '15px', lineHeight: 1.75, color: MUTED, marginBottom: '18px' }}>
+            <h2 style={{ fontSize: 'clamp(32px, 5vw, 56px)', fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1.05, color: INK, marginBottom: '24px' }}>Hi, I'm Peter.</h2>
+            <p style={{ fontSize: 'clamp(15px, 1.4vw, 17px)', lineHeight: 1.75, color: MUTED, marginBottom: '18px' }}>
               I'm <strong style={{ color: INK }}>Omogo Peter Onyedika</strong>. I've spent 5+ years building software for fintech companies, startups, nonprofits and data platforms across Africa and beyond, and I'm the founder of Japa Coach, YouExtractor, Gigora Network and Sadar Properties.
             </p>
-            <p style={{ fontSize: '15px', lineHeight: 1.75, color: MUTED, marginBottom: 0 }}>
+            <p style={{ fontSize: 'clamp(15px, 1.4vw, 17px)', lineHeight: 1.75, color: MUTED, marginBottom: '28px' }}>
               I don't say yes to everything. I take on a few projects at a time, so each one gets the focus it deserves, and I write the code myself.
             </p>
-            <div className="flex flex-wrap gap-8 pt-8 mt-8" style={{ borderTop: '1px solid #F1F5F9' }}>
+            <ul className="list-none m-0 p-0 grid grid-cols-1 sm:grid-cols-2 gap-3" style={{ marginBottom: '32px' }}>
+              {[
+                ['fa-layer-group', 'Full-stack web & mobile apps'],
+                ['fa-building-columns', 'Payments, wallets & fintech'],
+                ['fa-brain', 'AI features people actually use'],
+                ['fa-server', 'Deployment, servers & DevOps'],
+              ].map(([icon, label]) => (
+                <li key={label} className="flex items-center gap-3" style={{ fontSize: '14px', fontWeight: 600, color: INK }}>
+                  <span className="shrink-0 flex items-center justify-center" style={{ width: '32px', height: '32px', borderRadius: '8px', background: '#EFF6FF' }}>
+                    <i className={`fas ${icon}`} style={{ fontSize: '13px', color: ACCENT }}></i>
+                  </span>
+                  {label}
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap gap-3">
+              <Link to="/about" className="inline-flex items-center justify-center gap-2 no-underline transition-all duration-200" style={{ background: INK, color: '#fff', padding: '13px 24px', borderRadius: '100px', fontSize: '14px', fontWeight: 600 }}>
+                More about me <i className="fas fa-arrow-right" style={{ fontSize: '12px' }}></i>
+              </Link>
+              <a href="mailto:omogopeter48@gmail.com" className="inline-flex items-center justify-center gap-2 no-underline transition-all duration-200" style={{ background: '#fff', color: INK, padding: '13px 24px', borderRadius: '100px', fontSize: '14px', fontWeight: 600, border: '1px solid rgba(15,23,42,0.12)' }}>
+                Book a quick call
+              </a>
+            </div>
+            <div className="flex flex-wrap gap-10 pt-8 mt-10" style={{ borderTop: '1px solid #F1F5F9' }}>
               {[['5+', 'Years building'], ['9', 'Products shipped'], ['4', 'Clients right now']].map(([num, label]) => (
                 <div key={label}>
-                  <div style={{ fontSize: '28px', fontWeight: 900, letterSpacing: '-0.05em', color: PINK }}>{num}</div>
-                  <div style={{ fontSize: '12px', fontWeight: 500, color: '#64748B', marginTop: '2px' }}>{label}</div>
+                  <div style={{ fontSize: '36px', fontWeight: 900, letterSpacing: '-0.05em', color: ACCENT }}>{num}</div>
+                  <div style={{ fontSize: '13px', fontWeight: 500, color: '#64748B', marginTop: '2px' }}>{label}</div>
                 </div>
               ))}
             </div>
           </div>
-          <div className="relative order-1 lg:order-2 min-h-[18rem] sm:min-h-[24rem]">
-            <img src="/assets/professional_portrait_senior_software_engineer.jpeg" alt="Omogo Peter Onyedika" className="absolute inset-0 w-full h-full object-cover block" />
+          <div className="relative order-1 lg:order-2 aspect-[906/1080] lg:aspect-auto">
+            <img src="/assets/professional_portrait_senior_software_engineer.jpeg" alt="Omogo Peter Onyedika" className="absolute inset-0 w-full h-full object-cover object-top block" />
             <div className="absolute rounded-xl left-4 right-4 sm:right-auto bottom-4 sm:bottom-7 sm:left-7" style={{ background: '#fff', padding: '14px 18px', boxShadow: '0 8px 32px rgba(0,0,0,0.12)' }}>
               <div style={{ fontSize: '15px', fontWeight: 800, letterSpacing: '-0.03em', color: INK }}>Omogo Peter Onyedika</div>
               <div style={{ fontSize: '12px', color: '#64748B', marginTop: '2px' }}>Senior Software Infrastructure Engineer</div>

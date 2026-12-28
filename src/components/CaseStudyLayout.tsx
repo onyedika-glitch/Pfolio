@@ -7,7 +7,7 @@ import CTABanner from './CTABanner'
 import AppShowcase from './AppShowcase'
 import { MobileApp } from '../data/mobileApps'
 import { projects } from '../data/projects'
-import { PINK, INK, MUTED, card, glass, Heading, Lead } from './ui'
+import { ACCENT, INK, MUTED, card, glass, Heading, Lead } from './ui'
 
 interface MetricCard {
   value: string | React.ReactNode
@@ -114,7 +114,7 @@ export default function CaseStudyLayout({
   eyebrow, headline, subhead, metrics, metaItems, breadcrumbLabel,
   overviewProblem, overviewRole, archTitle, archSubhead, archCards, codeFilename, codeLines,
   pullQuote, decisionCards, resultCards, resultBody, founderNote1, founderNote2,
-  nextCaseTitle, nextCaseDesc, nextCaseLink, accentColor = PINK, codeBg = INK, mobileApps = [], links = [],
+  nextCaseTitle, nextCaseDesc, nextCaseLink, accentColor = ACCENT, codeBg = INK, mobileApps = [], links = [],
 }: Props) {
   const { pathname } = useLocation()
   const pageUrl = typeof window !== 'undefined' ? window.location.origin + pathname : ''
@@ -260,7 +260,7 @@ export default function CaseStudyLayout({
             <details data-reveal className="mt-6 overflow-hidden group" style={{ background: codeBg, borderRadius: '16px' }}>
               <summary className="cursor-pointer list-none flex items-center justify-between gap-4" style={{ padding: '18px 22px', color: '#fff' }}>
                 <span className="flex items-center gap-3 min-w-0">
-                  <i className="fas fa-code" style={{ fontSize: '13px', color: '#F9A8D4' }}></i>
+                  <i className="fas fa-code" style={{ fontSize: '13px', color: '#93C5FD' }}></i>
                   <span style={{ fontSize: '14px', fontWeight: 600 }}>Peek at the code</span>
                   <span className="truncate" style={{ fontSize: '12px', color: 'rgba(255,255,255,0.5)', fontFamily: 'Courier New, monospace' }}>{codeFilename}</span>
                 </span>

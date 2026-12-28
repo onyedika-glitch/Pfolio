@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react'
 
 /**
- * Full-page WebGL background: a slow pink "liquid" noise field, quantised
+ * Full-page WebGL background: a slow blue "liquid" noise field, quantised
  * with an 8x8 Bayer matrix so it reads as a dithered, pixel-grain gradient.
  * Ported from the Teami landing page (resources/js/dither-bg.js).
  */
@@ -81,16 +81,16 @@ const FRAGMENT_SHADER = `
     vec2 q, r;
     float n = pattern(st * 1.8, q, r);
 
-    // Soft cream -> light pink -> hot pink -> deep pink
-    vec3 c_bg = vec3(0.992, 0.95, 0.956);
-    vec3 c_light_pink = vec3(1.0, 0.72, 0.81);
-    vec3 c_pink = vec3(0.98, 0.25, 0.45);
-    vec3 c_deep_pink = vec3(0.82, 0.14, 0.26);
+    // Soft slate -> light blue -> blue -> deep blue
+    vec3 c_bg = vec3(0.973, 0.980, 0.988);
+    vec3 c_light_blue = vec3(0.80, 0.87, 0.98);
+    vec3 c_blue = vec3(0.38, 0.56, 0.95);
+    vec3 c_deep_blue = vec3(0.11, 0.31, 0.85);
 
     vec3 color = c_bg;
-    color = mix(color, c_light_pink, clamp(n * 1.3, 0.0, 1.0));
-    color = mix(color, c_pink, clamp(length(q) * 0.9, 0.0, 1.0));
-    color = mix(color, c_deep_pink, clamp(length(r.x) * 0.65, 0.0, 1.0));
+    color = mix(color, c_light_blue, clamp(n * 1.3, 0.0, 1.0));
+    color = mix(color, c_blue, clamp(length(q) * 0.9, 0.0, 1.0));
+    color = mix(color, c_deep_blue, clamp(length(r.x) * 0.65, 0.0, 1.0));
 
     vec2 ditherCoord = floor(gl_FragCoord.xy / u_pixelSize);
     float threshold = bayer8(ditherCoord) - 0.5;
@@ -194,7 +194,7 @@ export default function DitherBackground() {
       ref={canvasRef}
       aria-hidden="true"
       className="fixed inset-0 h-full w-full pointer-events-none"
-      style={{ zIndex: -1, background: '#FDF2F4' }}
+      style={{ zIndex: -1, background: '#F8FAFC' }}
     />
   )
 }

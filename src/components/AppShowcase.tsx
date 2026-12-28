@@ -22,7 +22,7 @@ export default function AppShowcase({ app }: { app: MobileApp }) {
     <div style={{ background: '#fff', border: '1px solid rgba(15,23,42,0.08)', borderRadius: '16px', boxShadow: '0 1px 2px rgba(0,0,0,0.04), 0 1px 3px rgba(0,0,0,0.08)' }} className="overflow-hidden">
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 p-5 md:p-7 pb-0 md:pb-0">
         <div className="min-w-0">
-          <div style={{ fontSize: '11px', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#BE185D', marginBottom: '8px' }}>{app.platform}</div>
+          <div style={{ fontSize: '11px', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#1D4ED8', marginBottom: '8px' }}>{app.platform}</div>
           <h3 style={{ fontSize: 'clamp(18px, 3vw, 22px)', fontWeight: 800, letterSpacing: '-0.03em', color: '#0F172A', marginBottom: '6px' }}>{app.name}</h3>
           <p style={{ fontSize: '14px', color: '#475569', lineHeight: 1.6, maxWidth: '560px' }}>{app.blurb}</p>
         </div>

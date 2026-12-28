@@ -5,7 +5,7 @@ import Seo from '../components/Seo'
 import Footer from '../components/Footer'
 import CTABanner from '../components/CTABanner'
 import { projectByLink } from '../components/ProjectCard'
-import { PINK, INK, MUTED, card, glass, Heading, Lead } from '../components/ui'
+import { ACCENT, INK, MUTED, card, glass, Heading, Lead } from '../components/ui'
 
 const services = [
   {
@@ -63,7 +63,7 @@ export default function ServicesPage() {
       {/* HERO */}
       <section className="site-container pt-28 md:pt-36 lg:pt-44 pb-12 md:pb-16">
         <h1 className="fade-in-2" style={{ fontSize: 'clamp(34px, 6vw, 64px)', fontWeight: 900, lineHeight: 1.06, letterSpacing: '-0.04em', color: INK, marginBottom: '22px', maxWidth: '820px' }}>
-          The hard parts, <span style={{ color: PINK }}>handled.</span>
+          The hard parts, <span style={{ color: ACCENT }}>handled.</span>
         </h1>
         <p className="fade-in-3" style={{ fontSize: 'clamp(15px, 1.5vw, 18px)', fontWeight: 500, color: '#1E293B', lineHeight: 1.7, maxWidth: '640px' }}>
           I don't dabble. I go deep on a few things: software that moves money, AI that actually ships, and whole products built end to end. Pick the one closest to what you're building.
@@ -78,8 +78,8 @@ export default function ServicesPage() {
             return (
               <Link key={s.path} to={s.path} data-reveal className="flex flex-col no-underline transition-all duration-300 hover:-translate-y-1 p-6 md:p-8" style={card}>
                 <div className="flex items-center gap-4 mb-5">
-                  <div className="shrink-0" style={{ width: '48px', height: '48px', background: '#FDF2F8', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <i className={`fas ${s.icon}`} style={{ fontSize: '20px', color: PINK }}></i>
+                  <div className="shrink-0" style={{ width: '48px', height: '48px', background: '#EFF6FF', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <i className={`fas ${s.icon}`} style={{ fontSize: '20px', color: ACCENT }}></i>
                   </div>
                   <h2 style={{ fontSize: 'clamp(20px, 2.4vw, 26px)', fontWeight: 900, letterSpacing: '-0.035em', color: INK }}>{s.title}</h2>
                 </div>
@@ -111,8 +111,8 @@ export default function ServicesPage() {
           <div data-reveal-group className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {included.map((item) => (
               <div key={item.title} data-reveal className="p-6" style={card}>
-                <div style={{ width: '40px', height: '40px', background: '#FDF2F8', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '16px' }}>
-                  <i className={`fas ${item.icon}`} style={{ fontSize: '16px', color: PINK }}></i>
+                <div style={{ width: '40px', height: '40px', background: '#EFF6FF', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '16px' }}>
+                  <i className={`fas ${item.icon}`} style={{ fontSize: '16px', color: ACCENT }}></i>
                 </div>
                 <h3 style={{ fontSize: '16px', fontWeight: 800, letterSpacing: '-0.02em', color: INK, marginBottom: '8px' }}>{item.title}</h3>
                 <p style={{ fontSize: '14px', lineHeight: 1.65, color: MUTED }}>{item.desc}</p>

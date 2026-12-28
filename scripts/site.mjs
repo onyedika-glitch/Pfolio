@@ -59,18 +59,18 @@ export const routes = [
     image: `${BASE}/og-image.jpg`,
   },
   {
-    path: '/team',
+    path: '/about',
     title: 'About | Omogo Peter Onyedika, Senior Software Infrastructure Engineer | DevOmogo',
     description: 'Omogo Peter Onyedika is a Senior Software Infrastructure Engineer and the founder of Japa Coach, YouExtractor, Gigora Network and Sadar Properties.',
     keywords: 'Omogo Peter Onyedika, software engineer, founder, DevOmogo, senior software infrastructure engineer',
     image: `${BASE}/og-image.jpg`,
-    jsonLd: { '@context': 'https://schema.org', '@type': 'Person', name: 'Omogo Peter Onyedika', jobTitle: 'Senior Software Infrastructure Engineer', url: `${BASE}/team`, sameAs: ['https://github.com/onyedika-glitch', 'https://x.com/peteromogo2'] },
+    jsonLd: { '@context': 'https://schema.org', '@type': 'Person', name: 'Omogo Peter Onyedika', jobTitle: 'Senior Software Infrastructure Engineer', url: `${BASE}/about`, sameAs: ['https://github.com/onyedika-glitch', 'https://x.com/peteromogo2'] },
   },
   {
     path: '/contact',
     title: 'Contact Omogo Peter Onyedika | Start a Project | DevOmogo',
-    description: 'Get in touch with Omogo Peter Onyedika to start a project: email omogopeter@devomogo.tech. Full-stack, fintech, healthcare and AI development.',
-    keywords: 'contact DevOmogo, start a project, hire software engineer, omogopeter@devomogo.tech',
+    description: 'Get in touch with Omogo Peter Onyedika to start a project: email omogopeter48@gmail.com. Full-stack, fintech, healthcare and AI development.',
+    keywords: 'contact DevOmogo, start a project, hire software engineer, omogopeter48@gmail.com',
     image: `${BASE}/og-image.jpg`,
   },
   {
@@ -171,7 +171,7 @@ export const site = {
   name: 'DevOmogo',
   description: 'Portfolio of Omogo Peter Onyedika, a Senior Software Infrastructure Engineer building fintech, healthcare, AI, marketplace and web platforms, and founder of Japa Coach, YouExtractor, Gigora Network and Sadar Properties.',
   facts: 'Based in Nigeria and works with clients worldwide. Takes on a few projects at a time and writes the code himself.',
-  email: 'omogopeter@devomogo.tech',
+  email: 'omogopeter48@gmail.com',
   github: 'https://github.com/onyedika-glitch',
 }
 

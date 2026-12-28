@@ -2,14 +2,14 @@ import React, { useState } from 'react'
 import Navbar from '../components/Navbar'
 import Seo from '../components/Seo'
 import Footer from '../components/Footer'
-import { PINK, INK, MUTED, card, glass } from '../components/ui'
+import { ACCENT, INK, MUTED, card, glass } from '../components/ui'
 
-const EMAIL = 'omogopeter@devomogo.tech'
+const EMAIL = 'omogopeter48@gmail.com'
 
 const ways = [
   { icon: 'fa-envelope', title: 'Email', body: 'I usually reply within 24 hours.', action: { label: EMAIL, href: `mailto:${EMAIL}` } },
   { icon: 'fa-video', title: 'Intro call', body: "An hour together. You walk me through what you're building, and I ask about your goals, your users and what's getting in the way." },
-  { icon: 'fa-globe', title: 'Where I work', body: 'London-informed. Africa-built. Working with clients across the UK, Europe, and Africa.' },
+  { icon: 'fa-globe', title: 'Where I work', body: 'I work with clients across the UK, Europe and Africa.' },
 ]
 
 const socials = [
@@ -50,8 +50,8 @@ export default function ContactPage() {
       <Navbar />
       <Seo
         title="Contact Omogo Peter Onyedika | Start a Project | DevOmogo"
-        description="Get in touch with Omogo Peter Onyedika to start a project: email omogopeter@devomogo.tech. Full-stack, fintech and AI development."
-        keywords="contact DevOmogo, start a project, hire software engineer, omogopeter@devomogo.tech"
+        description="Get in touch with Omogo Peter Onyedika to start a project: email omogopeter48@gmail.com. Full-stack, fintech and AI development."
+        keywords="contact DevOmogo, start a project, hire software engineer, omogopeter48@gmail.com"
       />
 
       {/* HERO + FORM */}
@@ -59,7 +59,7 @@ export default function ContactPage() {
         <div className="grid gap-10 lg:gap-14 grid-cols-1 lg:grid-cols-2 items-start">
           <div className="min-w-0">
             <h1 className="fade-in-2" style={{ fontSize: 'clamp(34px, 6vw, 64px)', fontWeight: 900, lineHeight: 1.06, letterSpacing: '-0.04em', color: INK, marginBottom: '22px' }}>
-              Got an idea? <span style={{ color: PINK }}>Let's talk it through.</span>
+              Got an idea? <span style={{ color: ACCENT }}>Let's talk it through.</span>
             </h1>
             <p className="fade-in-3" style={{ fontSize: 'clamp(15px, 1.5vw, 18px)', fontWeight: 500, color: '#1E293B', lineHeight: 1.7, marginBottom: '32px', maxWidth: '560px' }}>
               It all starts with an hour-long call. No pitch decks, no sales pressure, just an honest conversation with someone who has shipped real products to real users.
@@ -67,13 +67,13 @@ export default function ContactPage() {
             <div className="fade-in-4 flex flex-col gap-3">
               {ways.map((w) => (
                 <div key={w.title} className="flex items-start gap-4 p-5" style={card}>
-                  <div className="shrink-0" style={{ width: '42px', height: '42px', background: '#FDF2F8', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <i className={`fas ${w.icon}`} style={{ fontSize: '16px', color: PINK }}></i>
+                  <div className="shrink-0" style={{ width: '42px', height: '42px', background: '#EFF6FF', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <i className={`fas ${w.icon}`} style={{ fontSize: '16px', color: ACCENT }}></i>
                   </div>
                   <div className="min-w-0">
                     <div style={{ fontSize: '15px', fontWeight: 800, color: INK, marginBottom: '3px' }}>{w.title}</div>
                     {w.action && (
-                      <a href={w.action.href} className="no-underline" style={{ fontSize: '14px', fontWeight: 700, color: PINK, wordBreak: 'break-all' }}>{w.action.label}</a>
+                      <a href={w.action.href} className="no-underline" style={{ fontSize: '14px', fontWeight: 700, color: ACCENT, wordBreak: 'break-all' }}>{w.action.label}</a>
                     )}
                     <p style={{ fontSize: '14px', lineHeight: 1.6, color: MUTED, marginTop: w.action ? '2px' : 0 }}>{w.body}</p>
                   </div>
@@ -109,9 +109,9 @@ export default function ContactPage() {
               </div>
             )}
             {status === 'error' && (
-              <div role="alert" className="flex items-start gap-3 p-4" style={{ background: '#FDF2F8', border: '1px solid rgba(190,24,93,0.25)', borderRadius: '12px', fontSize: '14px', color: '#9D174D' }}>
+              <div role="alert" className="flex items-start gap-3 p-4" style={{ background: '#EFF6FF', border: '1px solid rgba(29,78,216,0.25)', borderRadius: '12px', fontSize: '14px', color: '#1E40AF' }}>
                 <i className="fas fa-circle-exclamation" style={{ marginTop: '2px' }}></i>
-                <span>{error} You can also email me directly at <a href={`mailto:${EMAIL}`} style={{ color: PINK, fontWeight: 700 }}>{EMAIL}</a>.</span>
+                <span>{error} You can also email me directly at <a href={`mailto:${EMAIL}`} style={{ color: ACCENT, fontWeight: 700 }}>{EMAIL}</a>.</span>
               </div>
             )}
             <button type="submit" disabled={status === 'sending'} className="inline-flex items-center justify-center gap-2 border-0 cursor-pointer disabled:opacity-60 disabled:cursor-wait"

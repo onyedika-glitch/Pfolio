@@ -6,7 +6,7 @@ const links = [
   { to: '/work', label: 'Work', match: (p: string) => p.startsWith('/work') },
   { to: '/services', label: 'Services', match: (p: string) => p.startsWith('/services') },
   { to: '/tech-stack', label: 'Tech Stack', match: (p: string) => p === '/tech-stack' },
-  { to: '/team', label: 'About', match: (p: string) => p === '/team' },
+  { to: '/about', label: 'About', match: (p: string) => p === '/about' },
   { to: '/contact', label: 'Contact', match: (p: string) => p === '/contact' },
 ]
 
@@ -73,7 +73,7 @@ export default function Navbar() {
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
           className="md:hidden flex items-center justify-center w-11 h-11 rounded-lg border-0 cursor-pointer"
-          style={{ background: open ? '#0F172A' : 'rgba(190,24,93,0.08)', color: open ? '#fff' : '#0F172A' }}
+          style={{ background: open ? '#0F172A' : 'rgba(29,78,216,0.08)', color: open ? '#fff' : '#0F172A' }}
           onClick={() => setOpen((v) => !v)}
         >
           <i className={`fas ${open ? 'fa-times' : 'fa-bars'}`} style={{ fontSize: '18px' }} />
@@ -96,7 +96,7 @@ export default function Navbar() {
                     className="block no-underline rounded-xl px-4 py-3.5 text-[15px] font-semibold"
                     style={{
                       color: active ? '#0F172A' : '#0F172A',
-                      background: active ? 'rgba(190,24,93,0.08)' : 'transparent',
+                      background: active ? 'rgba(29,78,216,0.08)' : 'transparent',
                     }}
                   >
                     {l.label}

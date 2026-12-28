@@ -1,4 +1,5 @@
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Routes, Route, Navigate, useLocation, useNavigationType } from 'react-router-dom'
 import useReveal from './hooks/useReveal'
 import DitherBackground from './components/DitherBackground'
 import HomePage from './pages/HomePage'
@@ -22,8 +23,20 @@ import SadarPropertiesPage from './pages/SadarPropertiesPage'
 import JapaCoachPage from './pages/JapaCoachPage'
 
 export default function App() {
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
+  const navType = useNavigationType()
   useReveal(pathname)
+
+  // Open each new page at the top (or at its #section), instead of keeping the old scroll position.
+  // Back/forward (POP) is left alone so the browser can return you to where you were.
+  useEffect(() => {
+    if (navType === 'POP') return
+    if (hash) {
+      const el = document.getElementById(hash.slice(1))
+      if (el) { el.scrollIntoView(); return }
+    }
+    window.scrollTo(0, 0)
+  }, [pathname, hash, navType])
 
   return (
     <>
@@ -37,7 +50,8 @@ export default function App() {
       <Route path="/services/fintechsystems" element={<FintechSystemsPage />} />
       <Route path="/services/healthcareplatforms" element={<HealthcarePlatformsPage />} />
       <Route path="/services/aiintegration" element={<AIIntegrationPage />} />
-      <Route path="/team" element={<TeamPage />} />
+      <Route path="/about" element={<TeamPage />} />
+      <Route path="/team" element={<Navigate to="/about" replace />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/work/youextractor" element={<YouExtractorCaseStudy />} />
       <Route path="/work/gigora-network" element={<GigoraNetworkPage />} />
