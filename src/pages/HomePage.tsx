@@ -283,7 +283,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="relative order-1 lg:order-2 aspect-[660/800] lg:aspect-auto">
-            <img src="/assets/peter_omogo_portrait.jpg" alt="Omogo Peter Onyedika" className="absolute inset-0 w-full h-full object-cover object-top block" />
+            <img src="/assets/peter_omogo_portrait_clean.jpg" alt="Omogo Peter Onyedika" className="absolute inset-0 w-full h-full object-cover object-top block" />
             <div className="absolute rounded-xl left-4 right-4 sm:right-auto bottom-4 sm:bottom-7 sm:left-7" style={{ background: '#fff', padding: '14px 18px', boxShadow: '0 8px 32px rgba(0,0,0,0.12)' }}>
               <div style={{ fontSize: '15px', fontWeight: 800, letterSpacing: '-0.03em', color: INK }}>Omogo Peter Onyedika</div>
               <div style={{ fontSize: '12px', color: '#64748B', marginTop: '2px' }}>Senior Software Infrastructure Engineer</div>
