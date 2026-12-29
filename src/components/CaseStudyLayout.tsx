@@ -308,7 +308,7 @@ export default function CaseStudyLayout({
       <section className="site-container section-pad">
         <div data-reveal className="grid grid-cols-1 md:grid-cols-[auto_1fr] gap-6 md:gap-10 p-6 sm:p-10 lg:p-12" style={card}>
           <div className="flex md:flex-col items-center md:items-start gap-4">
-            <img src="/assets/peter_onyedika_founder_portrait.jpeg" alt="Omogo Peter Onyedika" style={{ width: '72px', height: '72px', borderRadius: '50%', objectFit: 'cover' }} />
+            <img src="/assets/peter_omogo_avatar.jpg" alt="Omogo Peter Onyedika" style={{ width: '72px', height: '72px', borderRadius: '50%', objectFit: 'cover' }} />
             <div>
               <div style={{ fontSize: '15px', fontWeight: 800, color: INK }}>Omogo Peter Onyedika</div>
               <div style={{ fontSize: '12.5px', color: MUTED }}>Software engineer</div>

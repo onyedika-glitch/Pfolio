@@ -64,9 +64,6 @@ export default function HomePage() {
           <div className="fade-in-3 w-full max-w-md lg:ml-auto overflow-hidden" style={card}>
             <div className="flex items-center justify-between gap-3" style={{ padding: '14px 20px', borderBottom: '1px solid #F1F5F9' }}>
               <div style={{ fontSize: '13px', fontWeight: 700, color: INK }}>Recently shipped</div>
-              <span className="inline-flex items-center gap-1.5" style={{ fontSize: '11.5px', fontWeight: 500, color: '#64748B' }}>
-                <span className="status-dot-green"></span> Live in production
-              </span>
             </div>
             <ul className="list-none m-0 p-0">
               {recent.map((r, i) => (
@@ -285,8 +282,8 @@ export default function HomePage() {
               ))}
             </div>
           </div>
-          <div className="relative order-1 lg:order-2 aspect-[906/1080] lg:aspect-auto">
-            <img src="/assets/professional_portrait_senior_software_engineer.jpeg" alt="Omogo Peter Onyedika" className="absolute inset-0 w-full h-full object-cover object-top block" />
+          <div className="relative order-1 lg:order-2 aspect-[660/800] lg:aspect-auto">
+            <img src="/assets/peter_omogo_portrait.jpg" alt="Omogo Peter Onyedika" className="absolute inset-0 w-full h-full object-cover object-top block" />
             <div className="absolute rounded-xl left-4 right-4 sm:right-auto bottom-4 sm:bottom-7 sm:left-7" style={{ background: '#fff', padding: '14px 18px', boxShadow: '0 8px 32px rgba(0,0,0,0.12)' }}>
               <div style={{ fontSize: '15px', fontWeight: 800, letterSpacing: '-0.03em', color: INK }}>Omogo Peter Onyedika</div>
               <div style={{ fontSize: '12px', color: '#64748B', marginTop: '2px' }}>Senior Software Infrastructure Engineer</div>

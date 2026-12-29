@@ -62,7 +62,7 @@ export default function TeamPage() {
           </div>
           <div className="fade-in-3 relative mx-auto w-full" style={{ maxWidth: '440px' }}>
             <div className="overflow-hidden" style={{ ...card, padding: '10px' }}>
-              <img src="/assets/professional_portrait_senior_software_engineer.jpeg" alt="Omogo Peter Onyedika" className="block w-full" style={{ aspectRatio: '4 / 5', objectFit: 'cover', borderRadius: '10px' }} />
+              <img src="/assets/peter_omogo_portrait.jpg" alt="Omogo Peter Onyedika" className="block w-full" style={{ aspectRatio: '4 / 5', objectFit: 'cover', borderRadius: '10px' }} />
             </div>
             <div className="absolute left-4 right-4 sm:left-auto sm:-right-4 -bottom-5" style={{ ...card, padding: '12px 16px' }}>
               <div style={{ fontSize: '14px', fontWeight: 800, color: INK }}>Omogo Peter Onyedika</div>
