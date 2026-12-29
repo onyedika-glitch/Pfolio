@@ -170,7 +170,7 @@ export const routes = [
     title: 'SENTPORTAL: Encrypted Transcript Portal | Case Study | DevOmogo',
     description: 'Windows desktop app for the Department of Software Engineering, FUTO: libsodium-encrypted student results, offline Tesseract OCR for grade reports, Excel import and export, and HOD-signed transcript PDFs. Electron, Next.js, Hono, PGlite.',
     keywords: 'Electron desktop app, encrypted student records, libsodium, XChaCha20-Poly1305, transcript portal, Tesseract OCR, Hono, PGlite, Next.js, FUTO',
-    image: img('sentportal_login_futo.jpg'),
+    image: img('sentportal_start_screen_futo.jpg'),
   },
 ]
 
