@@ -9,6 +9,7 @@ const img = (name) => `${BASE}/assets/${name}`
 
 const projectItems = [
   ['Japa Coach: AI IELTS Practice', '/work/japa-coach'],
+  ['SENTPORTAL: Encrypted Transcript Portal', '/work/sentportal'],
   ['YouExtractor: Tutorial to Course & Code Generator', '/work/youextractor'],
   ['Gigora Network: Freelance Marketplace', '/work/gigora-network'],
   ['Discount Club Cayman: Membership Platform', '/work/discount-club-cayman'],
@@ -163,6 +164,13 @@ export const routes = [
     description: 'AI IELTS practice platform for Nigerians: spoken speaking tests marked by AI, writing feedback, full reading and listening tests. Laravel, Vue, Flutter Android app, self-hosted Whisper speech service. Founded.',
     keywords: 'AI IELTS app, speech recognition, Whisper, Laravel, Vue, Flutter, EdTech, Nigeria, Google Play Billing',
     image: img('japa_coach_ai_ielts_practice_app_teal.jpg'),
+  },
+  {
+    path: '/work/sentportal',
+    title: 'SENTPORTAL: Encrypted Transcript Portal | Case Study | DevOmogo',
+    description: 'Windows desktop app for the Department of Software Engineering, FUTO: libsodium-encrypted student results, offline Tesseract OCR for grade reports, Excel import and export, and HOD-signed transcript PDFs. Electron, Next.js, Hono, PGlite.',
+    keywords: 'Electron desktop app, encrypted student records, libsodium, XChaCha20-Poly1305, transcript portal, Tesseract OCR, Hono, PGlite, Next.js, FUTO',
+    image: img('sentportal_encrypted_transcript_portal_green.jpg'),
   },
 ]
 

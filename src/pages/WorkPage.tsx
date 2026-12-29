@@ -15,6 +15,7 @@ const categories = [
   { key: 'web', label: 'Web platforms' },
   { key: 'marketplace', label: 'Marketplace' },
   { key: 'realestate', label: 'Real estate' },
+  { key: 'desktop', label: 'Desktop apps' },
 ]
 
 const stats = [

@@ -426,6 +426,19 @@
           "value": "https://devomogo.tech/work/japa-coach"
         }
       ]
+    },
+    {
+      "source": "/work/sentportal.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://devomogo.tech/work/sentportal>; rel=\"canonical\""
+        },
+        {
+          "key": "Content-Location",
+          "value": "https://devomogo.tech/work/sentportal"
+        }
+      ]
     }
   ]
 }

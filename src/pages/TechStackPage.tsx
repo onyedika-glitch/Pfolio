@@ -10,31 +10,31 @@ const techCategories = [
     icon: 'fa-display',
     title: 'Frontend & UI',
     desc: 'Fast, responsive screens that work for everyone, on any device. From reusable components to pixel-perfect pages, I build frontends people actually enjoy using.',
-    tags: ['React.js', 'Next.js', 'React Native', 'Angular', 'Tailwind CSS', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'Figma', 'Framer Motion', 'Vue'],
+    tags: ['React.js', 'Next.js', 'React Native', 'Angular', 'Tailwind CSS', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'Figma', 'Framer Motion', 'Vue', 'Electron'],
   },
   {
     icon: 'fa-server',
     title: 'Backend & APIs',
     desc: 'Typed, well-documented APIs that stay calm when traffic spikes. REST or GraphQL, I build backends that are easy to reason about and hard to break.',
-    tags: ['Node.js', 'Express', 'Nest.js', 'Laravel', 'PHP', 'WordPress', 'Python', 'REST APIs', 'GraphQL', 'WebSockets', 'Socket.io', 'Postman'],
+    tags: ['Node.js', 'Express', 'Nest.js', 'Laravel', 'PHP', 'WordPress', 'Python', 'REST APIs', 'GraphQL', 'WebSockets', 'Socket.io', 'Postman', 'Hono', 'Zod'],
   },
   {
     icon: 'fa-database',
     title: 'Databases & Caching',
     desc: 'SQL, NoSQL or in-memory, chosen for how your app actually reads and writes data. I design schemas that grow with you and queries that stay quick.',
-    tags: ['PostgreSQL', 'MongoDB', 'MySQL', 'Firebase', 'Redis', 'Mongoose', 'SQLite', 'Supabase', 'Elasticsearch'],
+    tags: ['PostgreSQL', 'MongoDB', 'MySQL', 'Firebase', 'Redis', 'Mongoose', 'SQLite', 'Supabase', 'Elasticsearch', 'PGlite', 'Drizzle ORM'],
   },
   {
     icon: 'fa-cloud',
     title: 'DevOps & Cloud',
     desc: 'Containers, automated deploys and repeatable environments. Shipping should be boring: push, deploy, and roll back in seconds if something looks off.',
-    tags: ['Docker', 'AWS', 'Git', 'GitHub', 'GitHub Actions', 'TurboRepo', 'Expo', 'Capacitor', 'Vercel', 'Render', 'Hostinger VPS', 'PM2', 'CI/CD'],
+    tags: ['Docker', 'AWS', 'Git', 'GitHub', 'GitHub Actions', 'TurboRepo', 'Expo', 'Capacitor', 'Vercel', 'Render', 'Hostinger VPS', 'PM2', 'CI/CD', 'PythonAnywhere', 'pnpm workspaces', 'electron-builder', 'Vitest'],
   },
   {
     icon: 'fa-brain',
     title: 'Integrations & AI',
     desc: 'Payments, third-party APIs, LLMs and automation. I connect the services you rely on and add AI where it genuinely saves time or money.',
-    tags: ['Stripe', 'PayPal', 'Paystack', 'Mailchimp API', 'OpenAI', 'Claude API', 'Gemini API', 'OAuth 2.0', 'Google Play Console', 'Chrome Extensions'],
+    tags: ['Stripe', 'PayPal', 'Paystack', 'Mailchimp API', 'OpenAI', 'Claude API', 'Gemini API', 'OAuth 2.0', 'Google Play Console', 'Chrome Extensions', 'Tesseract.js OCR', 'Excel import & export'],
   },
 ]
 

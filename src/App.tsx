@@ -21,6 +21,7 @@ import SparksFunnelPage from './pages/SparksFunnelPage'
 import SsabhiPage from './pages/SsabhiPage'
 import SadarPropertiesPage from './pages/SadarPropertiesPage'
 import JapaCoachPage from './pages/JapaCoachPage'
+import SentportalPage from './pages/SentportalPage'
 
 export default function App() {
   const { pathname, hash } = useLocation()
@@ -62,6 +63,7 @@ export default function App() {
       <Route path="/work/ssabhi" element={<SsabhiPage />} />
       <Route path="/work/sadar-properties" element={<SadarPropertiesPage />} />
       <Route path="/work/japa-coach" element={<JapaCoachPage />} />
+      <Route path="/work/sentportal" element={<SentportalPage />} />
     </Routes>
     </>
   )
